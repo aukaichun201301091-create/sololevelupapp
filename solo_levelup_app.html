@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo LevelUp - Fitness & Nutrition App</title>
+    <link rel="stylesheet" href="solo_levelup_styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- App Container -->
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Solo LevelUp</h1>
+                </div>
+                <div class="user-profile">
+                    <div class="points-badge">
+                        <i class="fas fa-coins"></i>
+                        <span class="points">1,250 pts</span>
+                    </div>
+                    <div class="avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="app-main">
+            <!-- Dashboard Overview -->
+            <section class="dashboard">
+                <div class="dashboard-card">
+                    <div class="dashboard-header">
+                        <h2>Today's Progress</h2>
+                        <button class="share-btn" id="shareButton" title="Share this app">
+                            <i class="fas fa-share-alt"></i>
+                        </button>
+                    </div>
+                    <div class="progress-stats">
+                        <div class="stat">
+                            <span class="stat-value">75%</span>
+                            <span class="stat-label">Workout</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">2,100</span>
+                            <span class="stat-label">Calories</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">5/7</span>
+                            <span class="stat-label">Goals</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 75%"></div>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+                    <button class="action-btn">
+                        <i class="fas fa-utensils"></i>
+                        <span>Log Meal</span>
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>Workout</span>
+                    </button>
+                    <button class="action-btn">
+                        <i class="fas fa-trophy"></i>
+                        <span>Rewards</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Hosting Information Section -->
+            <section class="hosting-info">
+                <div class="info-card">
+                    <h3><i class="fas fa-info-circle"></i> Sharing Information</h3>
+                    <p>To share this app with others so they can access it:</p>
+                    <ol>
+                        <li>Host these files on a web server</li>
+                        <li>Use a service like GitHub Pages, Netlify, or Vercel</li>
+                        <li>Share the public URL provided by your hosting service</li>
+                    </ol>
+                    <p class="note">The share button provides a placeholder URL when running locally. Replace it with your actual hosted URL.</p>
+                </div>
+            </section>
+
+            <!-- Food Intake Section -->
+            <section class="food-intake">
+                <div class="section-header">
+                    <h2><i class="fas fa-utensils"></i> Food Intake</h2>
+                    <button class="btn-secondary">AI Analysis</button>
+                </div>
+                
+                <div class="food-log">
+                    <div class="meal-entry">
+                        <div class="meal-info">
+                            <h3>Breakfast</h3>
+                            <p>Oatmeal with berries</p>
+                        </div>
+                        <div class="meal-calories">
+                            <span>320 cal</span>
+                        </div>
+                    </div>
+                    
+                    <div class="meal-entry">
+                        <div class="meal-info">
+                            <h3>Lunch</h3>
+                            <p>Grilled chicken salad</p>
+                        </div>
+                        <div class="meal-calories">
+                            <span>450 cal</span>
+                        </div>
+                    </div>
+                    
+                    <div class="meal-entry add-meal">
+                        <button class="btn-primary">
+                            <i class="fas fa-plus"></i> Add Meal
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="restaurant-partner">
+                    <h3>Recommended for Dinner</h3>
+                    <div class="restaurant-card">
+                        <div class="restaurant-info">
+                            <h4>Fitness Kitchen</h4>
+                            <p>Healthy protein bowls</p>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(4.5)</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-action">
+                            <button class="btn-small">View Menu</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Personal Gym Coach Section -->
+            <section class="gym-coach">
+                <div class="section-header">
+                    <h2><i class="fas fa-dumbbell"></i> Your Coach</h2>
+                    <button class="btn-secondary">Change Goal</button>
+                </div>
+                
+                <div class="coach-card">
+                    <div class="coach-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="coach-info">
+                        <h3>Alex, Your AI Coach</h3>
+                        <p>Goal: Build Muscle Mass</p>
+                        <p>Current Plan: 5-day split</p>
+                    </div>
+                </div>
+                
+                <div class="workout-today">
+                    <h3>Today's Workout</h3>
+                    <div class="workout-plan">
+                        <div class="exercise">
+                            <div class="exercise-info">
+                                <h4>Bench Press</h4>
+                                <p>3 sets x 8-10 reps</p>
+                            </div>
+                            <div class="exercise-action">
+                                <button class="btn-small">Start</button>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-info">
+                                <h4>Incline Dumbbell Press</h4>
+                                <p>3 sets x 10-12 reps</p>
+                            </div>
+                            <div class="exercise-action">
+                                <button class="btn-small">Start</button>
+                            </div>
+                        </div>
+                        
+                        <div class="exercise">
+                            <div class="exercise-info">
+                                <h4>Cable Flyes</h4>
+                                <p>3 sets x 12-15 reps</p>
+                            </div>
+                            <div class="exercise-action">
+                                <button class="btn-small">Start</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="meal-recommendation">
+                    <h3>Post-Workout Meal</h3>
+                    <div class="meal-card">
+                        <div class="meal-details">
+                            <h4>Protein Shake</h4>
+                            <p>Whey protein, banana, almond milk</p>
+                            <span class="calories">280 cal</span>
+                        </div>
+                        <div class="meal-action">
+                            <button class="btn-small">Log Meal</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Rewards Section -->
+            <section class="rewards">
+                <div class="section-header">
+                    <h2><i class="fas fa-trophy"></i> Rewards & Points</h2>
+                    <button class="btn-secondary">Redeem</button>
+                </div>
+                
+                <div class="points-summary">
+                    <div class="points-card">
+                        <div class="points-icon">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <div class="points-info">
+                            <h3>1,250 Points</h3>
+                            <p>Earned this month</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="coupons">
+                    <h3>Available Coupons</h3>
+                    <div class="coupon-card">
+                        <div class="coupon-details">
+                            <h4>20% Off</h4>
+                            <p>Fitness Kitchen</p>
+                            <span class="expiry">Expires in 7 days</span>
+                        </div>
+                        <div class="coupon-action">
+                            <button class="btn-small">Use Now</button>
+                        </div>
+                    </div>
+                    
+                    <div class="coupon-card">
+                        <div class="coupon-details">
+                            <h4>Free Dessert</h4>
+                            <p>Green Cafe</p>
+                            <span class="expiry">Expires in 14 days</span>
+                        </div>
+                        <div class="coupon-action">
+                            <button class="btn-small">Use Now</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="#" class="nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-utensils"></i>
+                <span>Meals</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-dumbbell"></i>
+                <span>Workout</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-trophy"></i>
+                <span>Rewards</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="solo_levelup_script.js"></script>
+</body>
+</html>
